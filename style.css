@@ -1,0 +1,81 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: greenyellow;
+}
+
+.form {
+    width: 400px;
+    position: absolute;
+    top: 20%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: yellow;
+    border-radius: 10px;
+}
+
+.input{
+    width: 100%;
+    padding: 30px;
+    border: none;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+.input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+.list {
+    
+    padding: 0;
+    margin: 0;
+}
+
+.list li {
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    border-bottom: 1px dotted #05f319;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.list li:last-child {
+    border-bottom: none;
+}
+
+.list li .fa-trash-can {
+    position: absolute;
+    color: #ff4d4d;
+    cursor: pointer;
+    font-size: 18px;
+    right: 20px;
+    
+
+}
+.list li .fa-trash-can:hover {
+    color: #e47a7a;
+}
+
+.list li .fa-arrow-pointer {
+    position: absolute;
+    
+    color: #15d104;
+    cursor: pointer;
+    font-size: 18px;
+    right: 60px;
+   
+    
+}
+.list li .fa-arrow-pointer:hover {
+    color: #0056b3;
+}
+
+
+.checked {
+    text-decoration: line-through;
+    color: #cf0c0c;
+}
